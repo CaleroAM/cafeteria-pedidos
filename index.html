@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Pedidos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>☕ Cafetería: Simulador de Pedidos</h1>
+
+    <div class="controles">
+      <select id="bebida">
+        <option>Café americano</option>
+        <option>Capuchino</option>
+        <option>Latte</option>
+        <option>Chocolate caliente</option>
+        <option>Té chai</option>
+      </select>
+      <button id="addOrderBtn">Agregar Pedido</button>
+    </div>
+
+    <p class="resumen">
+      En proceso: <strong id="enProceso">0</strong> ·
+      Completados: <strong id="completados">0</strong>
+    </p>
+
+    <ul id="orderList"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
